@@ -1,37 +1,50 @@
 # n8n-nodes-merge-pdf
 
-> Combine multiple PDF files into a single document using PDF API Hub
+[![NPM Version](https://img.shields.io/npm/v/n8n-nodes-merge-pdf.svg)](https://www.npmjs.com/package/n8n-nodes-merge-pdf)
+[![License](https://img.shields.io/npm/l/n8n-nodes-merge-pdf.svg)](LICENSE.md)
 
-This is an [n8n](https://n8n.io/) community node. It lets you use **[PDF API Hub](https://pdfapihub.com)** in your n8n workflows.
+> Combine up to 25 PDF files into a single document — from URLs, base64, or binary input.
 
-## Prerequisites
+This is an [n8n](https://n8n.io/) community node powered by **[PDF API Hub](https://pdfapihub.com)**.
 
-- **n8n** v1.0.0 or later
-- A **PDF API Hub** API key — [get one free](https://pdfapihub.com)
+---
 
-## Installation
+## 🚀 Install
 
-1. Go to **Settings → Community Nodes**
-2. Select **Install a community node**
-3. Enter `n8n-nodes-merge-pdf`
-4. Agree to the risks and click **Install**
+1. Go to **Settings → Community Nodes** in n8n
+2. Enter `n8n-nodes-merge-pdf`
+3. Click **Install**
 
-## Operations
+## 🔑 Setup
 
-- **Merge PDF** — Combine multiple PDF files into a single document using PDF API Hub
+1. Sign up at [pdfapihub.com](https://pdfapihub.com) (free tier available)
+2. Copy your API key
+3. In n8n → **Credentials → New → PDF API Hub API** → paste your key
 
-## Credentials
+---
 
-You need a PDF API Hub API key to use this node:
+## ✨ Features
 
-1. Sign up at [pdfapihub.com](https://pdfapihub.com)
-2. Copy your API key from the dashboard
-3. In n8n, create new **PDF API Hub API** credentials and paste your key
+| Parameter | Description |
+|-----------|-------------|
+| **Input Type** | URLs (up to 25) or Binary files from previous nodes |
+| **Output Format** | URL (hosted 30 days), Base64, or Binary File |
+| **Output Filename** | Custom filename for the merged PDF |
+| **Metadata** | Set title, author, subject, and keywords on the output PDF |
 
-## Resources
+---
 
-- [PDF API Hub Documentation](https://pdfapihub.com/docs)
-- [n8n Community Nodes Documentation](https://docs.n8n.io/integrations/community-nodes/)
+## 💡 Use Cases
+
+- **Invoice bundles** — combine monthly invoices into one PDF
+- **Report compilation** — merge multiple report sections
+- **Document packages** — combine contracts, appendices, and cover pages
+- **Batch processing** — merge files from cloud storage or APIs
+
+## 📚 Resources
+
+- [PDF API Hub Docs](https://pdfapihub.com/docs)
+- [n8n Community Nodes](https://docs.n8n.io/integrations/community-nodes/)
 
 ## License
 
